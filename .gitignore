@@ -1,0 +1,13 @@
+# Java
+*.class
+*.jar
+.idea/
+*.iml
+out/
+target/
+build/
+classes/
+
+# VS Code
+.vscode/
+.settings/
